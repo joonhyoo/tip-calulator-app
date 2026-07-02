@@ -1,40 +1,24 @@
-# Design files (please do not remove 🙂)
-*.sketch
-*.fig
-*.xd
+node_modules
 
-# Dependencies
-/node_modules
-/.pnp
-.pnp.js
-yarn.debug.log*
-yarn.error.log*
-npm-debug.log*
-
-# Environment and secrets
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# Testing
-/coverage
-
-# Production
+# Output
+.output
+.vercel
+.netlify
+.wrangler
+/.svelte-kit
 /build
 /dist
-/.next
-/out
 
-# IDEs and editors
-/.idea
-/.vscode
-*.swp
-*.swo
-
-# Misc
-*.log
-*.pem
+# OS
 .DS_Store
 Thumbs.db
+
+# Env
+.env
+.env.*
+!.env.example
+!.env.test
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*

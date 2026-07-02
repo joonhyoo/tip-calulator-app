@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import 'tailwindcss';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@theme {
+	--font-sans: 'Space Mono';
+	--color-brand-primary: hsl(172, 67%, 45%);
+	--color-green-900: hsl(183, 100%, 15%);
+	--color-gray-500: hsl(186, 14%, 43%);
+	--color-gray-400: hsl(184, 14%, 56%);
+	--color-gray-200: hsl(185, 41%, 84%);
+	--color-gray-50: hsl(189, 47%, 97%);
+}
+
+@layer base {
+	* {
+		@apply font-bold;
+	}
+}
